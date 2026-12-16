@@ -1,6 +1,6 @@
 # Customer Classification Using Logistic Regression
 
-## Machine Learning Assignment
+
 
 ### Project Overview
 This project focuses on predicting customer churn using the Telco Customer Churn dataset. A Logistic Regression algorithm is used to classify whether a customer is likely to leave the service or continue using it.
